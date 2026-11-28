@@ -1,6 +1,6 @@
 # webpack-packager-patches
 
-[![npm](https://img.shields.io/badge/npm-webpack--packager-red)](https://www.npmjs.com/package/webpack-packager)
+[![npm](npm-webpack--packager-red.svg)](https://www.npmjs.com/package/webpack-packager)
 
 A webpack fork that adds a **customizable resource-path resolution hook**.
 
